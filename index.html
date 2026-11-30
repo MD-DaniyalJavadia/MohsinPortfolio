@@ -4,9 +4,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
-    <title>Mohsin - Personal Portfolio Template</title>
+    <meta name="description"
+        content="Portfolio of Muhammad Mohsin, a full stack developer working with PHP and ASP.NET Core.">
+    <meta name="keywords" content="Muhammad Mohsin, portfolio, full stack developer, PHP, ASP.NET Core">
+    <title>Muhammad Mohsin | Full Stack Developer</title>
     <!-- CSS -->
     <link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
     <link href="assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
@@ -17,7 +18,7 @@
     <link href="assets/plugins/fontawesome/css/all.css" rel="stylesheet">
 </head>
 
-<body data-preloader="true">
+<body data-preloader="true" data-bs-spy="scroll" data-bs-target=".nav-box">
 
     <!-- Cursor -->
     <div id="cursor"></div>
@@ -37,7 +38,7 @@
                         <span data-text="Let's Talk">Let's Talk</span>
                     </a>
                     <!-- Nav Menu Toggle -->
-                    <button id="nav-toggle" class="button button-sm button-dot button-white">
+                    <button type="button" id="nav-toggle" class="button button-sm button-dot button-white">
                         <span data-text="Menu">Menu</span>
                     </button>
                     <!-- Nav Menu Box -->
@@ -48,6 +49,9 @@
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link" href="#services"><i class="bi bi-arrow-right"></i>Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#skills"><i class="bi bi-arrow-right"></i>Skills</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link" href="#portfolio"><i class="bi bi-arrow-right"></i>Portfolio</a>
@@ -62,7 +66,6 @@
                             <li class="nav-item">
                                 <a class="nav-link" href="#testimonial"><i class="bi bi-arrow-right"></i>Testimonial</a>
                             </li>
-
                             <li class="nav-item">
                                 <a class="nav-link" href="#contact"><i class="bi bi-arrow-right"></i>Contact</a>
                             </li>
@@ -74,15 +77,14 @@
     </div>
     <!-- end Header -->
 
-    <main data-bs-spy="scroll" data-bs-target=".nav-box">
+    <main>
 
         <!-- Hero section -->
         <div id="about" class="hero-section">
             <div class="container text-center">
                 <div class="row">
                     <div class="col-12">
-                        <h1 class="hero-heading display-1 fw-bold mb-0 stroke-text">Muhammad Mohsin
-                        </h1>
+                        <h1 class="hero-heading display-1 fw-bold mb-0 stroke-text">Muhammad Mohsin</h1>
                     </div>
                 </div><!-- end row -->
             </div><!-- end container -->
@@ -95,7 +97,7 @@
                 <div class="col-12 col-lg-4 order-lg-2 text-center">
                     <!-- Hero Avatar -->
                     <div class="hero-avatar d-flex justify-content-center align-items-center">
-                        <img src="assets/images/Mohsin.png" alt="" class="img-fluid">
+                        <img src="assets/images/Mohsin.png" alt="Muhammad Mohsin" class="img-fluid">
                     </div>
                     <!-- end Hero Avatar -->
                 </div>
@@ -103,52 +105,53 @@
                     <div class="row g-4 g-lg-5">
                         <div class="col-12 col-md-4 col-lg-12">
                             <h6 class="sm-heading">About</h6>
-                            <p> I’m a skilled web developer with expertise in Responsive Web Design, PHP, and Full-Stack
+                            <p>I’m a skilled web developer with expertise in Responsive Web Design, PHP, and Full-Stack
                                 Development. I specialize in creating dynamic, user-friendly websites that work
                                 seamlessly across all devices. With experience in ASP.NET Core, I build robust, scalable
                                 back-end solutions. I’m passionate about delivering high-quality, maintainable code and
-                                staying updated with the latest web technologies. </p>
+                                staying updated with the latest web technologies.</p>
                         </div>
                         <div class="col-6 col-md-4 col-lg-12">
                             <h6 class="sm-heading">Skills</h6>
                             <ul class="list-inline-dot">
                                 <li>Web Development</li>
-                                <li>UI & UX Design</li>
+                                <li>UI &amp; UX Design</li>
                                 <li>Responsive Web Developer</li>
                                 <li>PHP Developer</li>
                                 <li>Full Stack Developer</li>
-                                <li>ASP .NET Core Developer </li>
+                                <li>ASP.NET Core Developer</li>
                             </ul>
                         </div>
                         <div class="col-6 col-md-4 col-lg-12">
                             <h6 class="sm-heading">Connect</h6>
                             <ul class="list-inline">
                                 <li>
-                                    <a class="button-circle button-circle-sm"
-                                        href="https://www.threads.com/@btw_._mohsin" target="_blank">
+                                    <a class="button-circle button-circle-sm" aria-label="Threads"
+                                        href="https://www.threads.com/@btw_._mohsin" target="_blank"
+                                        rel="noopener noreferrer">
                                         <i class="fa-brands fa-threads"></i>
                                         <i class="fa-brands fa-threads"></i>
                                     </a>
                                 </li>
                                 <li>
-                                    <a class="button-circle button-circle-sm"
-                                        href="https://www.instagram.com/btw_._mohsin?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
-                                        target="_blank">
+                                    <a class="button-circle button-circle-sm" aria-label="Instagram"
+                                        href="https://www.instagram.com/btw_._mohsin?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw=="
+                                        target="_blank" rel="noopener noreferrer">
                                         <i class="bi bi-instagram"></i>
                                         <i class="bi bi-instagram"></i>
                                     </a>
                                 </li>
                                 <li>
-                                    <a class="button-circle button-circle-sm" href="https://github.com/mohsin2304a"
-                                        target="_blank">
+                                    <a class="button-circle button-circle-sm" aria-label="GitHub"
+                                        href="https://github.com/mohsin2304a" target="_blank" rel="noopener noreferrer">
                                         <i class="bi bi-github"></i>
                                         <i class="bi bi-github"></i>
                                     </a>
                                 </li>
-                                <!-- Added LinkedIn Button Below -->
                                 <li>
-                                    <a class="button-circle button-circle-sm"
-                                        href="https://www.linkedin.com/in/mohsin-8a4934407/" target="_blank">
+                                    <a class="button-circle button-circle-sm" aria-label="LinkedIn"
+                                        href="https://www.linkedin.com/in/mohsin-8a4934407/" target="_blank"
+                                        rel="noopener noreferrer">
                                         <i class="bi bi-linkedin"></i>
                                         <i class="bi bi-linkedin"></i>
                                     </a>
@@ -162,7 +165,7 @@
                     <div class="bg-dark text-white p-4 p-lg-5 rounded shadow-sm position-relative overflow-hidden">
                         <h6 class="text-uppercase me-5 text-secondary mb-2 small">Resume</h6>
                         <h4 class="fw-semibold me-5 mb-2">View My Work</h4>
-                        <p class="fw-light mb-4">Explore my resume and to see my skills and experience in action.</p>
+                        <p class="fw-light mb-4">Explore my resume to see my skills and experience in action.</p>
                         <a href="Mohsin.pdf" target="_blank"
                             class="btn btn-outline-light btn-sm px-4 py-2 rounded-pill transition-all">
                             <i class="bi bi-download me-2"></i>Download Resume
@@ -171,8 +174,6 @@
                             style="font-size: 5rem; line-height: 1; pointer-events: none;">📄</div>
                     </div>
                 </div>
-
-
             </div><!-- end row -->
         </div><!-- end container -->
         <!-- end About section -->
@@ -195,16 +196,13 @@
                                     </div>
                                     <div class="service-title">
                                         <i class="bi bi-brush"></i>
-                                        <h3>Front-End Development
-                                        </h3>
+                                        <h3>Front-End Development</h3>
                                     </div>
                                     <div class="service-text">
                                         <p>I specialize in creating responsive, visually appealing websites that offer
                                             seamless experiences across all devices. Using HTML, CSS, JavaScript, and
                                             modern frameworks, I ensure that your website looks great and works
-                                            flawlessly, whether it's viewed on a desktop, tablet, or mobile.
-
-                                        </p>
+                                            flawlessly, whether it's viewed on a desktop, tablet, or mobile.</p>
                                     </div>
                                 </div>
                             </div>
@@ -216,18 +214,13 @@
                                     </div>
                                     <div class="service-title">
                                         <i class="bi bi-code-slash"></i>
-                                        <h3>Back-End Development
-                                        </h3>
+                                        <h3>Back-End Development</h3>
                                     </div>
                                     <div class="service-text">
-                                        <p>
-                                            With experience in PHP and ASP.NET Core, I build robust and scalable
+                                        <p>With experience in PHP and ASP.NET Core, I build robust and scalable
                                             back-end solutions that power your website. I focus on optimizing
                                             performance, ensuring security, and creating a solid foundation for your
-                                            website’s functionality and growth.
-
-
-                                        </p>
+                                            website’s functionality and growth.</p>
                                     </div>
                                 </div>
                             </div>
@@ -239,16 +232,13 @@
                                     </div>
                                     <div class="service-title">
                                         <i class="bi bi-laptop"></i>
-                                        <h3>Full-Stack Development
-                                        </h3>
+                                        <h3>Full-Stack Development</h3>
                                     </div>
                                     <div class="service-text">
-                                        <p>
-                                            As a Full-Stack Developer, I integrate both front-end and back-end
+                                        <p>As a Full-Stack Developer, I integrate both front-end and back-end
                                             technologies to build complete, dynamic websites. My approach focuses on
                                             delivering high-quality, maintainable code and staying updated with the
-                                            latest industry trends to provide you with the best web solutions.
-                                        </p>
+                                            latest industry trends to provide you with the best web solutions.</p>
                                     </div>
                                 </div>
                             </div>
@@ -259,6 +249,7 @@
             </div><!-- end container -->
         </div>
         <!-- end Services section -->
+
         <!-- Skills section -->
         <div id="skills" class="section">
             <div class="container">
@@ -278,28 +269,19 @@
                                     </div>
                                     <div class="skill-items">
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>HTML5</span>
-                                                <span>95%</span>
-                                            </div>
+                                            <div class="skill-info"><span>HTML5</span><span>95%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 95%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>CSS3</span>
-                                                <span>90%</span>
-                                            </div>
+                                            <div class="skill-info"><span>CSS3</span><span>90%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 90%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>JavaScript</span>
-                                                <span>85%</span>
-                                            </div>
+                                            <div class="skill-info"><span>JavaScript</span><span>85%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 85%"></div>
                                             </div>
@@ -317,28 +299,19 @@
                                     </div>
                                     <div class="skill-items">
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>PHP</span>
-                                                <span>90%</span>
-                                            </div>
+                                            <div class="skill-info"><span>PHP</span><span>90%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 90%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>Laravel</span>
-                                                <span>88%</span>
-                                            </div>
+                                            <div class="skill-info"><span>Laravel</span><span>88%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 88%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>ASP.NET Core MVC</span>
-                                                <span>80%</span>
-                                            </div>
+                                            <div class="skill-info"><span>ASP.NET Core MVC</span><span>80%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 80%"></div>
                                             </div>
@@ -356,39 +329,27 @@
                                     </div>
                                     <div class="skill-items">
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>MySQL</span>
-                                                <span>92%</span>
-                                            </div>
+                                            <div class="skill-info"><span>MySQL</span><span>92%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 92%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>SQL Server</span>
-                                                <span>85%</span>
-                                            </div>
+                                            <div class="skill-info"><span>SQL Server</span><span>85%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 85%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>MongoDB</span>
-                                                <span>85%</span>
-                                            </div>
+                                            <div class="skill-info"><span>MongoDB</span><span>85%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 85%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>FireBase</span>
-                                                <span>50%</span>
-                                            </div>
+                                            <div class="skill-info"><span>Firebase</span><span>50%</span></div>
                                             <div class="progress">
-                                                <div class="progress-bar" style="width: 85%"></div>
+                                                <div class="progress-bar" style="width: 50%"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -404,27 +365,19 @@
                                     </div>
                                     <div class="skill-items">
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>Responsive Design</span>
-                                                <span>95%</span>
-                                            </div>
+                                            <div class="skill-info"><span>Responsive Design</span><span>95%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 95%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>UI/UX Design</span>
-                                                <span>85%</span>
-                                            </div>
+                                            <div class="skill-info"><span>UI/UX Design</span><span>85%</span></div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 85%"></div>
                                             </div>
                                         </div>
                                         <div class="skill-item">
-                                            <div class="skill-info">
-                                                <span>Git Version Control</span>
-                                                <span>80%</span>
+                                            <div class="skill-info"><span>Git Version Control</span><span>80%</span>
                                             </div>
                                             <div class="progress">
                                                 <div class="progress-bar" style="width: 80%"></div>
@@ -439,358 +392,360 @@
             </div><!-- end container -->
         </div>
         <!-- end Skills section -->
-<!-- Portfolio Section -->
-<section id="portfolio" class="section-box" aria-labelledby="portfolio-title">
-    <div class="section-sm bg-dark border-radius-1">
-        <div class="container">
 
-            <!-- Section Heading -->
-            <div class="row align-items-end">
-                <div class="col-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
-                    <span class="title-heading text-white-04">Portfolio</span>
-                    <h2 id="portfolio-title" class="display-3 fw-medium">
-                        Recent <span class="text-gradient">Works</span>
-                    </h2>
-                    <p class="text-white-50 mb-0">
-                        A selection of web projects showcasing my experience in frontend development,
-                        responsive design, interactive interfaces, and modern web technologies.
-                    </p>
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section-box" aria-labelledby="portfolio-title">
+            <div class="section-sm bg-dark border-radius-1">
+                <div class="container">
 
-                    <div class="mt-4 d-flex gap-2" aria-label="Portfolio slider controls">
-                        <button type="button"
-                            class="swiper-portfolio-prev button-circle cursor-link"
-                            aria-label="Previous projects">
-                            <i class="bi bi-arrow-left text-white" aria-hidden="true"></i>
-                        </button>
-                        <button type="button"
-                            class="swiper-portfolio-next button-circle cursor-link"
-                            aria-label="Next projects">
-                            <i class="bi bi-arrow-right text-white" aria-hidden="true"></i>
-                        </button>
+                    <!-- Section Heading -->
+                    <div class="row align-items-end">
+                        <div class="col-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+                            <span class="title-heading text-white-04">Portfolio</span>
+                            <h2 id="portfolio-title" class="display-3 fw-medium">
+                                Recent <span class="text-gradient">Works</span>
+                            </h2>
+                            <p class="text-white-50 mb-0">
+                                A selection of web projects showcasing my experience in frontend development,
+                                responsive design, interactive interfaces, and modern web technologies.
+                            </p>
+
+                            <div class="mt-4 d-flex gap-2" aria-label="Portfolio slider controls">
+                                <button type="button" class="swiper-portfolio-prev button-circle cursor-link"
+                                    aria-label="Previous projects">
+                                    <i class="bi bi-arrow-left text-white" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="swiper-portfolio-next button-circle cursor-link"
+                                    aria-label="Next projects">
+                                    <i class="bi bi-arrow-right text-white" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Slider -->
+                    <div class="swiper portfolio-slider mt-4 mt-lg-5">
+                        <div class="swiper-wrapper align-items-stretch">
+
+
+                            <!-- Project 1: Game of Thrones -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#gameOfThronesModal" data-bs-toggle="modal"
+                                            data-bs-target="#gameOfThronesModal"
+                                            aria-label="View Game of Thrones project details">
+                                            <img src="assets/images/game-of-thrones.png"
+                                                class="w-100 h-100 object-fit-cover"
+                                                alt="Game of Thrones The Ancient Chronicles fantasy website preview"
+                                                loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>Responsive Design</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#gameOfThronesModal"
+                                                data-bs-toggle="modal" data-bs-target="#gameOfThronesModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                                Game of Thrones – The Ancient Chronicles
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 2: Band Website -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#bandWebsiteModal" data-bs-toggle="modal"
+                                            data-bs-target="#bandWebsiteModal"
+                                            aria-label="View Band Website project details">
+                                            <img src="assets/images/Capture.PNG" class="w-100 h-100 object-fit-cover"
+                                                alt="Band Website preview" loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>Responsive</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#bandWebsiteModal"
+                                                data-bs-toggle="modal" data-bs-target="#bandWebsiteModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> Band Website
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 3: Shoes Website -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#shoesWebsiteModal" data-bs-toggle="modal"
+                                            data-bs-target="#shoesWebsiteModal"
+                                            aria-label="View Shoes Website project details">
+                                            <img src="assets/images/resize-imageshoes.png"
+                                                class="w-100 h-100 object-fit-cover" alt="Shoes Website preview"
+                                                loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>Responsive</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#shoesWebsiteModal"
+                                                data-bs-toggle="modal" data-bs-target="#shoesWebsiteModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> Shoes Website
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 4: Gym Website -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#gymWebsiteModal" data-bs-toggle="modal"
+                                            data-bs-target="#gymWebsiteModal"
+                                            aria-label="View Gym Website project details">
+                                            <img src="assets/images/Atlas%20Gym.webp"
+                                                class="w-100 h-100 object-fit-cover" alt="Gym Website preview"
+                                                loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML</li>
+                                            <li>CSS</li>
+                                            <li>JavaScript</li>
+                                            <li>Bootstrap 5</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#gymWebsiteModal"
+                                                data-bs-toggle="modal" data-bs-target="#gymWebsiteModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> Gym Website
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 5: Netflix UI Clone -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#netflixCloneModal" data-bs-toggle="modal"
+                                            data-bs-target="#netflixCloneModal"
+                                            aria-label="View Netflix UI Clone project details">
+                                            <img src="assets/images/Netflix%20Clone.webp"
+                                                class="w-100 h-100 object-fit-cover" alt="Netflix UI Clone preview"
+                                                loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML</li>
+                                            <li>CSS</li>
+                                            <li>JavaScript</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#netflixCloneModal"
+                                                data-bs-toggle="modal" data-bs-target="#netflixCloneModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> Netflix UI Clone
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 6: Counter App -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#counterAppModal" data-bs-toggle="modal"
+                                            data-bs-target="#counterAppModal"
+                                            aria-label="View Counter App project details">
+                                            <img src="assets/images/image.png" class="w-100 h-100 object-fit-cover"
+                                                alt="Counter App preview" loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>Angular</li>
+                                            <li>TypeScript</li>
+                                            <li>Components</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#counterAppModal"
+                                                data-bs-toggle="modal" data-bs-target="#counterAppModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> Counter App
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Project 7: National Park -->
+                            <div class="swiper-slide h-auto d-flex">
+                                <article
+                                    class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
+                                    <div class="portfolio-img position-relative">
+                                        <a href="#nationalParkModal" data-bs-toggle="modal"
+                                            data-bs-target="#nationalParkModal"
+                                            aria-label="View National Park project details">
+                                            <img src="assets/images/nationpark.PNG" class="w-100 h-100 object-fit-cover"
+                                                alt="National Park website preview" loading="lazy">
+                                            <div
+                                                class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-50">
+                                                <div class="text-white text-center">
+                                                    <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
+                                                    <div>View Project</div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="p-4 d-flex flex-column flex-grow-1">
+                                        <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                                            <li>HTML</li>
+                                            <li>CSS</li>
+                                            <li>Bootstrap 5</li>
+                                        </ul>
+                                        <h3 class="fs-5 mb-0">
+                                            <a class="text-white text-decoration-none" href="#nationalParkModal"
+                                                data-bs-toggle="modal" data-bs-target="#nationalParkModal">
+                                                <i class="bi bi-arrow-right" aria-hidden="true"></i> National Park
+                                            </a>
+                                        </h3>
+                                    </div>
+                                </article>
+                            </div>
+
+                        </div>
                     </div>
                 </div>
             </div>
+        </section>
+        <!-- End Portfolio Section -->
 
-            <!-- Portfolio Slider -->
-            <div class="swiper portfolio-slider mt-4 mt-lg-5">
-                <div class="swiper-wrapper align-items-stretch">
+        <!-- =============================================
+             PROJECT MODALS
+             ============================================= -->
 
-                    <!-- Project 1: Game of Thrones -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#gameOfThronesModal"
-                                    data-bs-toggle="modal"
-                                    data-bs-target="#gameOfThronesModal"
-                                    aria-label="View Game of Thrones project details">
-                                    <!-- Save the supplied project screenshot at this path -->
-                                    <img src="assets/images/game-of-thrones.png"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Game of Thrones The Ancient Chronicles fantasy website preview"
-                                        loading="lazy">
 
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
+        <!-- Game of Thrones Modal -->
+        <div class="modal fade" id="gameOfThronesModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content bg-dark">
+                    <div class="modal-header border-0">
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <img src="assets/images/game-of-thrones.png"
+                                    alt="Game of Thrones The Ancient Chronicles" class="img-fluid rounded">
                             </div>
 
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
+                            <div class="col-lg-6">
+                                <h3>Game of Thrones – The Ancient Chronicles</h3>
+
+                                <ul class="list-inline-dot sm-heading text-white mb-4">
                                     <li>HTML5</li>
                                     <li>CSS3</li>
                                     <li>JavaScript</li>
                                     <li>Responsive Design</li>
                                 </ul>
-                                <h3 class="fs-5 mb-2">
-                                    <a class="text-white text-decoration-none"
-                                        href="#gameOfThronesModal"
-                                        data-bs-toggle="modal"
-                                        data-bs-target="#gameOfThronesModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                                        Game of Thrones – The Ancient Chronicles
-                                    </a>
-                                </h3>
-                                <p class="text-white-50 small mb-0">
-                                    A cinematic fantasy-themed experience featuring medieval visuals,
-                                    elegant typography, golden accents, and interactive navigation.
+
+                                <p>
+                                    A cinematic fantasy-themed website inspired by the
+                                    world of Game of Thrones. Featuring medieval visuals,
+                                    elegant typography, golden accents, and interactive
+                                    navigation to create an immersive experience.
                                 </p>
-                            </div>
-                        </article>
-                    </div>
 
-                    <!-- Project 2: Band Website -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#bandWebsiteModal" data-bs-toggle="modal" data-bs-target="#bandWebsiteModal"
-                                    aria-label="View Band Website project details">
-                                    <img src="assets/images/Capture.PNG"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Band Website preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#bandWebsiteModal"
-                                        data-bs-toggle="modal" data-bs-target="#bandWebsiteModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> Band Website
+                                <div class="d-flex gap-3 mt-4">
+                                    <a href="YOUR_LIVE_DEMO_LINK" class="button button-sm button-dot" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <span data-text="Live Demo">Live Demo</span>
                                     </a>
-                                </h3>
-                            </div>
-                        </article>
-                    </div>
 
-                    <!-- Project 3: Shoes Website -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#shoesWebsiteModal" data-bs-toggle="modal" data-bs-target="#shoesWebsiteModal"
-                                    aria-label="View Shoes Website project details">
-                                    <img src="assets/images/resize-imageshoes.png"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Shoes Website preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#shoesWebsiteModal"
-                                        data-bs-toggle="modal" data-bs-target="#shoesWebsiteModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> Shoes Website
+                                    <a href="YOUR_GITHUB_LINK" class="button button-sm button-dot button-white"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <span data-text="View Code">View Code</span>
                                     </a>
-                                </h3>
+                                </div>
                             </div>
-                        </article>
-                    </div>
-
-                    <!-- Project 4: Gym Website -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#gymWebsiteModal" data-bs-toggle="modal" data-bs-target="#gymWebsiteModal"
-                                    aria-label="View Gym Website project details">
-                                    <img src="assets/images/Atlas Gym.webp"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Gym Website preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap 5</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#gymWebsiteModal"
-                                        data-bs-toggle="modal" data-bs-target="#gymWebsiteModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> Gym Website
-                                    </a>
-                                </h3>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- Project 5: Netflix UI Clone -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#netflixCloneModal" data-bs-toggle="modal" data-bs-target="#netflixCloneModal"
-                                    aria-label="View Netflix UI Clone project details">
-                                    <img src="assets/images/Netflix Clone.webp"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Netflix UI Clone preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>HTML</li><li>CSS</li><li>JavaScript</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#netflixCloneModal"
-                                        data-bs-toggle="modal" data-bs-target="#netflixCloneModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> Netflix UI Clone
-                                    </a>
-                                </h3>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- Project 6: Counter App -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#counterAppModal" data-bs-toggle="modal" data-bs-target="#counterAppModal"
-                                    aria-label="View Counter App project details">
-                                    <img src="assets/images/image.png"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="Counter App preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>Angular</li><li>TypeScript</li><li>Components</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#counterAppModal"
-                                        data-bs-toggle="modal" data-bs-target="#counterAppModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> Counter App
-                                    </a>
-                                </h3>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- Project 7: National Park -->
-                    <div class="swiper-slide h-auto d-flex">
-                        <article class="portfolio-box bg-dark w-100 h-100 d-flex flex-column rounded overflow-hidden">
-                            <div class="portfolio-img position-relative">
-                                <a href="#nationalParkModal" data-bs-toggle="modal" data-bs-target="#nationalParkModal"
-                                    aria-label="View National Park project details">
-                                    <img src="assets/images/nationpark.PNG"
-                                        class="w-100 h-100 object-fit-cover"
-                                        alt="National Park website preview" loading="lazy">
-                                    <div class="portfolio-overlay position-absolute top-0 start-0 w-100 h-100
-                                                d-flex align-items-center justify-content-center
-                                                bg-dark bg-opacity-50">
-                                        <div class="text-white text-center">
-                                            <i class="bi bi-eye-fill fs-3" aria-hidden="true"></i>
-                                            <div>View Project</div>
-                                        </div>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="p-4 d-flex flex-column flex-grow-1">
-                                <ul class="list-inline d-flex flex-wrap gap-2 text-white small mb-3">
-                                    <li>HTML</li><li>CSS</li><li>Bootstrap 5</li>
-                                </ul>
-                                <h3 class="fs-5 mb-0">
-                                    <a class="text-white text-decoration-none" href="#nationalParkModal"
-                                        data-bs-toggle="modal" data-bs-target="#nationalParkModal">
-                                        <i class="bi bi-arrow-right" aria-hidden="true"></i> National Park
-                                    </a>
-                                </h3>
-                            </div>
-                        </article>
+                        </div>
                     </div>
 
                 </div>
             </div>
         </div>
-    </div>
-</section>
-<!-- End Portfolio Section -->
-
-
-<!-- Game of Thrones Project Details Modal -->
-<div class="modal fade" id="gameOfThronesModal" tabindex="-1"
-    aria-labelledby="gameOfThronesModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
-        <div class="modal-content bg-dark text-white border border-secondary">
-            <div class="modal-header border-secondary">
-                <div>
-                    <span class="title-heading text-white-50">Featured Project</span>
-                    <h2 class="modal-title fs-4 mt-1" id="gameOfThronesModalLabel">
-                        Game of Thrones – The Ancient Chronicles
-                    </h2>
-                </div>
-                <button type="button" class="btn-close btn-close-white"
-                    data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-
-            <div class="modal-body">
-                <img src="assets/images/game-of-thrones.png"
-                    class="img-fluid rounded mb-4 w-100"
-                    alt="Game of Thrones The Ancient Chronicles website preview"
-                    loading="lazy">
-
-                <h3 class="h5">Project Overview</h3>
-                <p class="text-white-50">
-                    An immersive, fantasy-themed website inspired by the legendary world of
-                    Game of Thrones. The interface uses a cinematic hero section, medieval
-                    aesthetics, elegant typography, and golden visual accents to create a
-                    premium storytelling experience.
-                </p>
-
-                <h3 class="h5 mt-4">Key Highlights</h3>
-                <ul class="text-white-50">
-                    <li>Cinematic, full-screen hero section with a fantasy-inspired visual theme.</li>
-                    <li>Medieval-inspired layout, typography, borders, and gold accent details.</li>
-                    <li>Navigation for exploring the world, characters, houses, and history.</li>
-                    <li>Responsive layout designed for different screen sizes.</li>
-                </ul>
-
-                <h3 class="h5 mt-4">Technologies</h3>
-                <div class="d-flex flex-wrap gap-2">
-                    <span class="badge bg-secondary">HTML5</span>
-                    <span class="badge bg-secondary">CSS3</span>
-                    <span class="badge bg-secondary">JavaScript</span>
-                    <span class="badge bg-secondary">Responsive Web Design</span>
-                </div>
-            </div>
-
-            <div class="modal-footer border-secondary">
-                <button type="button" class="btn btn-outline-light"
-                    data-bs-dismiss="modal">Close</button>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- End Game of Thrones Project Details Modal -->
-
-
-        <!-- =============================================
-     PROJECT MODALS
-     ============================================= -->
-
         <!-- Modal: Band Website -->
         <div class="modal fade" id="bandWebsiteModal" tabindex="-1" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered modal-xl">
@@ -817,11 +772,12 @@
                                     JavaScript.</p>
                                 <div class="d-flex gap-3 mt-4">
                                     <a href="https://band-website-ten.vercel.app/" class="button button-sm button-dot"
-                                        target="_blank">
+                                        target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
                                     <a href="https://github.com/MD-DaniyalJavadia/BandWebsite"
-                                        class="button button-sm button-dot button-white" target="_blank">
+                                        class="button button-sm button-dot button-white" target="_blank"
+                                        rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
@@ -857,14 +813,16 @@
                                 <p>A fully static website showcasing a variety of shoes. Explore the collection
                                     effortlessly with a clean, modern UI — built with pure HTML, CSS, and JavaScript.
                                 </p>
+                                <!-- Add your links, then remove the comment tags around this block
                                 <div class="d-flex gap-3 mt-4">
-                                    <a href="#" class="button button-sm button-dot" target="_blank">
+                                    <a href="LIVE_DEMO_URL" class="button button-sm button-dot" target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
-                                    <a href="#" class="button button-sm button-dot button-white" target="_blank">
+                                    <a href="GITHUB_URL" class="button button-sm button-dot button-white" target="_blank" rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
+                                -->
                             </div>
                         </div>
                     </div>
@@ -883,7 +841,7 @@
                     <div class="modal-body">
                         <div class="row">
                             <div class="col-lg-6">
-                                <img src="assets/images/Atlas Gym.webp" alt="Gym Website" class="img-fluid rounded">
+                                <img src="assets/images/Atlas%20Gym.webp" alt="Gym Website" class="img-fluid rounded">
                             </div>
                             <div class="col-lg-6">
                                 <h3>Gym Website</h3>
@@ -896,14 +854,16 @@
                                 <p>A responsive UI developed for a client's gym. Showcases membership plans, class
                                     schedules, and trainer profiles — built with HTML, CSS, JavaScript, and Bootstrap 5.
                                 </p>
+                                <!-- Add your links, then remove the comment tags around this block
                                 <div class="d-flex gap-3 mt-4">
-                                    <a href="#" class="button button-sm button-dot" target="_blank">
+                                    <a href="LIVE_DEMO_URL" class="button button-sm button-dot" target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
-                                    <a href="#" class="button button-sm button-dot button-white" target="_blank">
+                                    <a href="GITHUB_URL" class="button button-sm button-dot button-white" target="_blank" rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
+                                -->
                             </div>
                         </div>
                     </div>
@@ -922,7 +882,7 @@
                     <div class="modal-body">
                         <div class="row">
                             <div class="col-lg-6">
-                                <img src="assets/images/Netflix Clone.webp" alt="Netflix UI Clone"
+                                <img src="assets/images/Netflix%20Clone.webp" alt="Netflix UI Clone"
                                     class="img-fluid rounded">
                             </div>
                             <div class="col-lg-6">
@@ -935,14 +895,16 @@
                                 <p>A Netflix UI clone built using HTML, CSS, and JavaScript, showcasing responsive
                                     design and interactive elements including a hero banner, scrollable content rows,
                                     and hover effects.</p>
+                                <!-- Add your links, then remove the comment tags around this block
                                 <div class="d-flex gap-3 mt-4">
-                                    <a href="#" class="button button-sm button-dot" target="_blank">
+                                    <a href="LIVE_DEMO_URL" class="button button-sm button-dot" target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
-                                    <a href="#" class="button button-sm button-dot button-white" target="_blank">
+                                    <a href="GITHUB_URL" class="button button-sm button-dot button-white" target="_blank" rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
+                                -->
                             </div>
                         </div>
                     </div>
@@ -973,14 +935,16 @@
                                 <p>An Angular-based counter app that demonstrates component architecture, two-way data
                                     binding, and event handling — with increment, decrement, and reset functionality.
                                 </p>
+                                <!-- Add your links, then remove the comment tags around this block
                                 <div class="d-flex gap-3 mt-4">
-                                    <a href="#" class="button button-sm button-dot" target="_blank">
+                                    <a href="LIVE_DEMO_URL" class="button button-sm button-dot" target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
-                                    <a href="#" class="button button-sm button-dot button-white" target="_blank">
+                                    <a href="GITHUB_URL" class="button button-sm button-dot button-white" target="_blank" rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
+                                -->
                             </div>
                         </div>
                     </div>
@@ -1012,11 +976,12 @@
                                     images and park details. Designed using HTML, CSS, and Bootstrap 5.</p>
                                 <div class="d-flex gap-3 mt-4">
                                     <a href="https://national-park-lemon.vercel.app/"
-                                        class="button button-sm button-dot" target="_blank">
+                                        class="button button-sm button-dot" target="_blank" rel="noopener noreferrer">
                                         <span data-text="Live Demo">Live Demo</span>
                                     </a>
                                     <a href="https://github.com/MD-DaniyalJavadia/National-Park"
-                                        class="button button-sm button-dot button-white" target="_blank">
+                                        class="button button-sm button-dot button-white" target="_blank"
+                                        rel="noopener noreferrer">
                                         <span data-text="View Code">View Code</span>
                                     </a>
                                 </div>
@@ -1026,6 +991,7 @@
                 </div>
             </div>
         </div>
+
         <!-- Education section -->
         <div id="education" class="section pb-0">
             <div class="container">
@@ -1052,7 +1018,7 @@
                                         programming and mathematics.</p>
                                 </div>
                             </div>
-                            <!-- Education box 3: Advance Diploma in Software Engineering (Pursuing) -->
+                            <!-- Education box 3: Advance Diploma -->
                             <div class="col-12 col-md-8">
                                 <div class="fancy-box">
                                     <h4>Advance Diploma in Software Engineering</h4>
@@ -1082,9 +1048,10 @@
                             <!-- Certificate 1 -->
                             <div class="col-12 col-md-6 col-lg-4">
                                 <div class="fancy-box">
-                                    <img src="./assets/images/1778821810009.jpg" class="cert-img" data-bs-toggle="modal"
-                                        data-bs-target="#certModal" data-img="./assets/images/1778821810009.jpg"
-                                        alt="Certificate 1">
+                                    <img src="assets/images/1778821810009.jpg" class="cert-img img-fluid"
+                                        data-bs-toggle="modal" data-bs-target="#certModal"
+                                        data-img="assets/images/1778821810009.jpg"
+                                        alt="Microsoft SQL Server certificate">
                                     <h5 class="mt-2">Microsoft SQL Server - ITRONIX</h5>
                                 </div>
                             </div>
@@ -1092,9 +1059,9 @@
                             <!-- Certificate 2 -->
                             <div class="col-12 col-md-6 col-lg-4">
                                 <div class="fancy-box">
-                                    <img src="./assets/images/1778822165408.jpg" class="cert-img" data-bs-toggle="modal"
-                                        data-bs-target="#certModal" data-img="./assets/images/1778822165408.jpg"
-                                        alt="Certificate 2">
+                                    <img src="assets/images/1778822165408.jpg" class="cert-img img-fluid"
+                                        data-bs-toggle="modal" data-bs-target="#certModal"
+                                        data-img="assets/images/1778822165408.jpg" alt="C# and .NET certificate">
                                     <h5 class="mt-2">C# and .NET - TestDome</h5>
                                 </div>
                             </div>
@@ -1102,24 +1069,22 @@
                             <!-- Certificate 3 -->
                             <div class="col-12 col-md-6 col-lg-4">
                                 <div class="fancy-box">
-                                    <img src="./assets/images/1778822216238.jpg" class="cert-img" data-bs-toggle="modal"
-                                        data-bs-target="#certModal" data-img="./assets/images/1778822216238.jpg"
-                                        alt="Certificate 3">
+                                    <img src="assets/images/1778822216238.jpg" class="cert-img img-fluid"
+                                        data-bs-toggle="modal" data-bs-target="#certModal"
+                                        data-img="assets/images/1778822216238.jpg" alt="SQL certificate">
                                     <h5 class="mt-2">SQL - TestDome</h5>
                                 </div>
                             </div>
-                            <!-- Parent row me yeh class add karein -->
-                            <div class="row justify-content-center">
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="fancy-box text-center">
-                                        <!-- text-center se andar ka text aur image center ho jayenge -->
-                                        <img src="./assets/images/Screenshot 2026-06-02 114621.png"
-                                            class="cert-img img-fluid mx-auto d-block" data-bs-toggle="modal"
-                                            data-bs-target="#certModal"
-                                            data-img="./assets/images/Screenshot 2026-06-02 114621.png"
-                                            alt="Certificate 3">
-                                        <h5 class="mt-2">Techwiz 5 - Aptech</h5>
-                                    </div>
+
+                            <!-- Certificate 4 -->
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <div class="fancy-box text-center">
+                                    <img src="assets/images/Screenshot%202026-06-02%20114621.png"
+                                        class="cert-img img-fluid mx-auto d-block" data-bs-toggle="modal"
+                                        data-bs-target="#certModal"
+                                        data-img="assets/images/Screenshot%202026-06-02%20114621.png"
+                                        alt="Techwiz 5 certificate">
+                                    <h5 class="mt-2">Techwiz 5 - Aptech</h5>
                                 </div>
                             </div>
                         </div><!-- end row(inner) -->
@@ -1128,39 +1093,38 @@
             </div><!-- end container -->
         </div>
         <!-- end Certificates section -->
-        <div class="modal fade" id="certModal" tabindex="-1" aria-hidden="true">
+
+        <!-- Certificate Modal -->
+        <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalLabel" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content bg-dark border-0">
-
                     <div class="modal-header border-0">
-                        <h5 class="modal-title text-white">Certificate</h5>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                        <h5 class="modal-title text-white" id="certModalLabel">Certificate</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
                     </div>
-
                     <div class="modal-body text-center">
-                        <img id="modalCertImg" src="" class="img-fluid rounded">
+                        <img id="modalCertImg" alt="Certificate preview" class="img-fluid rounded">
                     </div>
-
                 </div>
             </div>
         </div>
+
         <!-- Self-Assessment Section -->
         <div id="testimonial" class="section py-5 bg-dark mt-5">
             <div class="container">
                 <div class="row">
                     <div class="col-12 text-center">
                         <h2 class="text-white mb-4">Why Work With Me?</h2>
-                        <!-- Added margin-bottom to create space below -->
                         <p class="text-white mb-4">I’m a passionate designer/developer eager to collaborate and create
                             innovative solutions. Here’s why I believe I can bring value to your projects.</p>
-                        <!-- Added margin-bottom -->
                     </div>
                 </div>
 
                 <!-- My Skills & Approach -->
                 <div class="row">
                     <div class="col-md-4">
-                        <h3 class="text-white mb-3">Skills & Expertise</h3> <!-- Added margin-bottom -->
+                        <h3 class="text-white mb-3">Skills &amp; Expertise</h3>
                         <ul class="list-unstyled text-white">
                             <li>UI/UX Design</li>
                             <li>Front-end Development (HTML, CSS, JS)</li>
@@ -1169,7 +1133,7 @@
                         </ul>
                     </div>
                     <div class="col-md-4">
-                        <h3 class="text-white mb-3">My Approach</h3> <!-- Added margin-bottom -->
+                        <h3 class="text-white mb-3">My Approach</h3>
                         <ul class="list-unstyled text-white">
                             <li>Clear Communication</li>
                             <li>Focus on User-Centered Design</li>
@@ -1178,15 +1142,14 @@
                         </ul>
                     </div>
                     <div class="col-md-4">
-                        <h3 class="text-white mb-3">Looking for Opportunities</h3> <!-- Added margin-bottom -->
+                        <h3 class="text-white mb-3">Looking for Opportunities</h3>
                         <p class="text-white mb-4">I am currently seeking freelance or part-time opportunities to
-                            collaborate on interesting projects and enhance my skills.</p> <!-- Added margin-bottom -->
+                            collaborate on interesting projects and enhance my skills.</p>
                     </div>
                 </div>
             </div><!-- end container -->
         </div>
         <!-- end Self-Assessment Section -->
-
 
         <!-- Contact section -->
         <div id="contact" class="section pb-0">
@@ -1200,11 +1163,13 @@
                         <div class="row g-4 g-lg-5">
                             <div class="col-12 col-md-6">
                                 <h6 class="sm-heading">Email:</h6>
-                                <h3 class="mb-0">worksmohsin064@gmail.com</h3>
+                                <h3 class="mb-0 text-break">
+                                    <a href="mailto:worksmohsin064@gmail.com">worksmohsin064@gmail.com</a>
+                                </h3>
                             </div>
                             <div class="col-12 col-md-6">
                                 <h6 class="sm-heading">Call:</h6>
-                                <h3 class="mb-0">+92 328 3790056</h3>
+                                <h3 class="mb-0"><a href="tel:+923283790056">+92 328 3790056</a></h3>
                             </div>
                         </div><!-- end row(inner) -->
                         <!-- Contact Form -->
@@ -1212,17 +1177,18 @@
                             <form method="post" action="https://formspree.io/f/meenodra" id="contactform">
                                 <div class="row gx-3 gy-0">
                                     <div class="col-12 col-md-6">
-                                        <input type="text" aria-required="true" id="name" name="name" placeholder="Name"
+                                        <input type="text" id="name" name="name" placeholder="Name" aria-label="Name"
                                             required>
                                     </div>
                                     <div class="col-12 col-md-6">
-                                        <input type="email" aria-required="true" id="email" name="email"
-                                            placeholder="E-Mail" required>
+                                        <input type="email" id="email" name="email" placeholder="E-Mail"
+                                            aria-label="E-Mail" required>
                                     </div>
                                 </div>
-                                <input type="text" id="subject" aria-required="true" name="subject"
-                                    placeholder="Subject" required>
-                                <textarea name="message" id="message" placeholder="Message"></textarea>
+                                <input type="text" id="subject" name="subject" placeholder="Subject"
+                                    aria-label="Subject" required>
+                                <textarea name="message" id="message" placeholder="Message" aria-label="Message"
+                                    required></textarea>
                                 <button class="button button-dot" type="submit">
                                     <span data-text="Send Message">Send Message</span>
                                 </button>
@@ -1235,7 +1201,6 @@
                         </div><!-- end contact-form -->
                     </div>
                 </div><!-- end row -->
-
             </div><!-- end container -->
         </div>
         <!-- end Contact section -->
@@ -1250,7 +1215,7 @@
 
     <!-- Scroll To Top -->
     <div class="scrolltotop">
-        <a class="button-circle" href="#">
+        <a class="button-circle" href="#" aria-label="Scroll to top">
             <i class="bi bi-arrow-up"></i>
             <i class="bi bi-arrow-up"></i>
         </a>
@@ -1258,18 +1223,22 @@
     <!-- end Scroll To Top -->
 
     <!-- JavaScripts -->
-    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
     <script src="assets/plugins/jquery.min.js"></script>
     <script src="assets/plugins/plugins.js"></script>
     <script src="assets/js/functions.js"></script>
     <script>
-        document.querySelectorAll('.cert-img').forEach(img => {
-            img.addEventListener('click', function () {
-                document.getElementById('modalCertImg').src = this.getAttribute('data-img');
-            });
+        // Set the certificate image whenever the certificate modal opens
+        const certModal = document.getElementById('certModal');
+
+        certModal.addEventListener('show.bs.modal', function (event) {
+            const trigger = event.relatedTarget;
+            if (trigger) {
+                const image = document.getElementById('modalCertImg');
+                image.src = trigger.dataset.img;
+                image.alt = trigger.alt;
+            }
         });
     </script>
 </body>
 
->>>>>>> main
 </html>
