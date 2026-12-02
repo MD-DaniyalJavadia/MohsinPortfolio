@@ -368,7 +368,7 @@ $("#contactform").on("submit", function(e) {
         "Responsive layout engineered for desktop, tablet, and mobile viewports."
       ],
       technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
-      liveUrl: "",
+      liveUrl: "https://game-of-thrones-the-ancient-chronic.vercel.app/",
       githubUrl: ""
     },
     "band-website": {
@@ -386,8 +386,29 @@ $("#contactform").on("submit", function(e) {
       ],
       technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
       liveUrl: "https://band-website-ten.vercel.app/",
-      githubUrl: "https://github.com/MD-DaniyalJavadia/BandWebsite"
+      githubUrl: ""
     },
+
+"perfume-website": {
+    category: "E-Commerce Website",
+    title: "L'ESSENCE – Luxury Perfume Store",
+    image: "assets/images/Perfume Website.png",
+    alt: "Luxury perfume e-commerce website storefront preview",
+    overview:
+        "A luxury-inspired perfume e-commerce website designed to showcase premium fragrances through an elegant and modern storefront. It features curated fragrance collections, sophisticated product presentations, and dedicated sections for accounts, order tracking, and shopping bags, providing a seamless shopping experience.",
+    features: [
+        "Elegant luxury-inspired design with premium visual presentation.",
+        "Curated perfume collections with dedicated product sections.",
+        "Dedicated navigation for collections, accounts, and shopping bags.",
+        "Order tracking section for a convenient shopping experience.",
+        "Responsive and user-friendly layout for desktop and mobile devices."
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+    liveUrl: "https://perfume-website-two-zeta.vercel.app/",
+    githubUrl: ""
+},
+
+
     "shoes-website": {
       category: "E-Commerce UI",
       title: "The Shoes – Footwear Showcase",
@@ -471,7 +492,7 @@ $("#contactform").on("submit", function(e) {
       ],
       technologies: ["HTML5", "CSS3", "Bootstrap 5"],
       liveUrl: "https://national-park-lemon.vercel.app/",
-      githubUrl: "https://github.com/MD-DaniyalJavadia/National-Park"
+      githubUrl: ""
     }
   };
 
